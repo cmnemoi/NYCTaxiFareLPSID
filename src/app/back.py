@@ -1,11 +1,9 @@
 import json
 
-import joblib
-import pandas as pd
-import numpy as np
-
 import googlemaps
-
+import joblib
+import numpy as np
+import pandas as pd
 import streamlit as st
 
 
@@ -86,7 +84,7 @@ def get_trip_distance(location_1: str, location_2: str) -> float:
     distance_matrix_result = gmaps.distance_matrix(location_1, location_2)
 
     if distance_matrix_result["status"] != "OK":
-        raise Exception(
+        raise RuntimeError(
             f"Une erreur s'est produite durant l'appel à l'API Google Maps : {distance_matrix_result['status']}"
         )
 

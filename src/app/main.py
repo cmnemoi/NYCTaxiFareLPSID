@@ -1,7 +1,6 @@
 import streamlit as st
 from back import get_trip_distance, get_trip_fare, load_form_fields
 
-
 st.title("Estimation du prix d'une course de taxis à New York")
 st.subheader("Par Enzo Risbetz et Charles-Meldhine Madi Mnemoi")
 
@@ -37,7 +36,7 @@ with st.form("Submit Form"):
             fields["PULocationLabel"], fields["DOLocationLabel"]
         )
 
-        fields["trip_distance"] = 0.1 if trip_distance < 0.1 else trip_distance
+        fields["trip_distance"] = max(trip_distance, 0.1)
 
         st.write(
             "Votre trajet de {:.2f}km coûtera environ {:.2f} $.".format(
