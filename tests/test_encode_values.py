@@ -1,5 +1,6 @@
-from src.app.back import encode_values
 import pandas as pd
+
+from src.app.back import encode_values
 
 
 def test_encode_creative_mobile_and_credit_card():

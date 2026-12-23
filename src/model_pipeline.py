@@ -5,14 +5,12 @@ We"re building the ML production pipeline in this script.
 # Imports
 import numpy as np
 import pandas as pd
-
-from sklearn.model_selection import train_test_split
-from sklearn.linear_model import LinearRegression
-from sklearn.compose import make_column_transformer
-from sklearn.preprocessing import OrdinalEncoder, StandardScaler, FunctionTransformer
-from sklearn.pipeline import Pipeline, make_pipeline
-
 from joblib import dump
+from sklearn.compose import make_column_transformer
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import Pipeline, make_pipeline
+from sklearn.preprocessing import FunctionTransformer, OrdinalEncoder, StandardScaler
 
 np.random.seed(0)
 
