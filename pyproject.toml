@@ -5,7 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.10,<3.11"
 dependencies = [
-    "altair==4.2.2",
+    "altair==6.2.2",
     "attrs==23.2.0",
     "blinker==1.9.0",
     "cachetools==5.4.0",
